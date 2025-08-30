@@ -1,0 +1,44 @@
+name: daily3
+description: "Daily3 - 하루 3개 목표 달성 앱"
+
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.7.2
+
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # Core dependencies
+  cupertino_icons: ^1.0.8
+  
+  # State management
+  provider: ^6.1.2
+  
+  # Local storage
+  sqflite: ^2.3.3
+  path: ^1.9.0
+  
+  # Date & Calendar
+  intl: ^0.19.0
+  table_calendar: ^3.0.9
+  
+  # Utilities
+  uuid: ^4.4.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+
+  flutter_lints: ^5.0.0
+
+
+flutter:
+
+
+  uses-material-design: true
+
